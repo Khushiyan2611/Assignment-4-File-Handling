@@ -1,0 +1,5 @@
+Product | Original Price | Discounted Price
+Camera|5000|4250.0
+
+Total Items: 5
+Average Discounted Price: 4913.0

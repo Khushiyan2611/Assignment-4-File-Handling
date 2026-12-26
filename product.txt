@@ -1,0 +1,3 @@
+mouse|800 
+keyboard|2000
+airpods|1500
